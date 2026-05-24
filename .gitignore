@@ -1,0 +1,10 @@
+venv/
+results/
+final_model/
+dataset/
+*.safetensors
+*.pt
+*.pth
+*.bin
+credentials.json
+__pycache__/
