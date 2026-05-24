@@ -88,3 +88,27 @@ results/
 main.py
 requirements.txt
 README.md
+
+🚀 Installation
+Clone Repository
+git clone https://github.com/Fy1zN/PhishBERT.git
+Move into Project Folder
+cd PhishBERT
+Install Dependencies
+pip install -r requirements.txt
+Run Project
+python main.py
+🔮 Future Improvements
+Real-time phishing detection
+Browser extension integration
+URL reputation analysis
+Advanced BERT fine-tuning
+Threat intelligence integration
+Live email scanning system
+👨‍💻 Author
+Krish Malhotra
+GitHub: https://github.com/Fy1zN
+LinkedIn: https://www.linkedin.com/in/krish-malhotra-903092317/
+⭐ Support
+
+If you found this project useful, consider giving it a star on GitHub.
