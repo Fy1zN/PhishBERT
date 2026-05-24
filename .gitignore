@@ -8,3 +8,6 @@ dataset/
 *.bin
 credentials.json
 __pycache__/
+*.csv
+dataset/
+datasets/
